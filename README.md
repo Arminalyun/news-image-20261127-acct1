@@ -1,39 +1,25 @@
 # The World in One Day — Friday 27 November 2026
 
-[![make.fun](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=bounty)
-[![Rank](https://make.fun/badge/news-image-20261127/arminalyun/news-image-20261127-acct1/rank.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=bounty)
-[![Reward](https://make.fun/badge/news-image-20261127/arminalyun/news-image-20261127-acct1/reward.svg)](https://make.fun/bounty/news-image-20261127?utm_source=github&utm_medium=readme&utm_campaign=bounty)
+[![make.fun](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127/)
+[![rank](https://make.fun/badge/news-image-20261127/Arminalyun/news-image-20261127-acct1/rank.svg)](https://make.fun/bounty/news-image-20261127/leaderboard)
+[![reward](https://make.fun/badge/news-image-20261127/Arminalyun/news-image-20261127-acct1/reward.svg)](https://make.fun/bounty/news-image-20261127/leaderboard)
 
-A one-page broadsheet that sums up the world's news of **Friday 27 November 2026**:
-40 stories across 8 regions, drawn as a dense newspaper front page.
+One image summing up the world's news of Friday 27 November 2026:
+42 stories across 11 regions and 19 fields, drawn as a broadsheet front page.
 
-## What is on the page
+- 3 big heroes: the US disabling the blockade-runner Pacific Archer off Hormuz,
+  China's CSI 300 surging +4.2%, and New Zealand's coalition one seat short (65/130).
+- Every story carries a confidence badge — OFFICIAL, REPORTED, ON RECORD or CLAIM —
+  with the taxonomy explained in the footer.
+- A DATE CHECK strip lists five big stories that broke on earlier days and were
+  deliberately left out, so nothing on the page is from the wrong day.
+- All scenes are flat-vector drawings (Python + Pillow); no photos.
 
-- **9 heroes** — the EU summit failing to agree the €45bn Ukraine loan, the
-  Strait of Hormuz tanker attack pushing Brent to about $97.71, Russia's
-  155-drone wave over Ukraine, plus the Houthi strike on Aramco Jazan, the
-  Gaza strike, the US Air Force cyber breach, Congo's Ebola outbreak passing
-  12,000 cases, New Zealand's coalition losing its majority, and the
-  Thanksgiving storm.
-- **THE DAY IN UTC** — a timeline of the day's key moments.
-- **THE DAY IN NUMBERS** — 40 stories, 8 regions, 155 drones, €45bn blocked,
-  $97.71 Brent, 12,021 Ebola cases.
-- **WHERE IT HAPPENED** — a world map with numbered dots for every story and
-  a region index.
-- **ALSO ON FRIDAY 27 NOVEMBER** — stories 10–40 in brief, from Spain's
-  election to the Dark Eagle hypersonic battery and the Norse Atlantic
-  bankruptcy.
-- **DATE CHECK** — every story happened or was first reported on 27 November
-  2026; items from other dates were left out.
-- All illustrations are original flat-vector drawings made with PIL.
+## Run
 
-## How it runs
+```sh
+python3 main.py            # writes $MAKEFUN_OUTPUT_DIR/entry.png (default /output)
+python3 build.py           # local run: writes ./out/entry.png and ./entry.png
+```
 
-`build.py` draws `entry.png` (1024×1024, deterministic, offline, PIL only).
-`main.py` copies `entry.png` to `/output/entry.png` (or
-`$MAKEFUN_OUTPUT_DIR/entry.png` when set). Running it twice writes identical
-bytes.
-
-## Licence
-
-MIT — see `LICENSE`.
+No network. Deterministic: two runs write identical bytes.
